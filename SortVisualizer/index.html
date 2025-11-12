@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced DAA Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1> Advanced DAA Sorting Visualizer</h1>
+    <div class="controls">
+      <select id="algorithm">
+        <option value="bubble">Bubble Sort</option>
+        <option value="selection">Selection Sort</option>
+        <option value="insertion">Insertion Sort</option>
+        <option value="merge">Merge Sort</option>
+        <option value="quick">Quick Sort</option>
+        <option value="heap">Heap Sort</option>
+      </select>
+
+      <label>Size:</label>
+      <input type="range" id="size" min="10" max="80" value="40" />
+
+      <label>Speed:</label>
+      <input type="range" id="speed" min="10" max="500" value="200" />
+
+      <button id="generate">Generate Array</button>
+      <button id="sort">Start Sort</button>
+    </div>
+
+    <div id="stats" class="stats-panel">
+      <p><strong>Algorithm:</strong> <span id="algo-name">Bubble Sort</span></p>
+      <p><strong>Comparisons:</strong> <span id="comparisons">0</span></p>
+      <p><strong>Swaps:</strong> <span id="swaps">0</span></p>
+      <p><strong>Elapsed Time:</strong> <span id="time">0 ms</span></p>
+      <p><strong>Time Complexity:</strong> <span id="time-comp">O(n²)</span></p>
+      <p><strong>Space Complexity:</strong> <span id="space-comp">O(1)</span></p>
+    </div>
+  </header>
+
+  <div id="bars-container" class="bars-container"></div>
+
+  <footer>
+    <p>Developed by Shreya Das | DAA Project 2025 | HTML • CSS • JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

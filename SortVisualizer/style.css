@@ -1,0 +1,160 @@
+/* ===== GENERAL STYLING ===== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  margin: 0;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== HEADER / CONTROL PANEL ===== */
+header {
+  width: 100%;
+  backdrop-filter: blur(12px);
+  background: rgba(30, 30, 30, 0.45);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  padding: 1.2rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  font-weight: 600;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  margin: 0.5rem 0;
+}
+
+.controls {
+  margin-top: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  background: linear-gradient(135deg, #00bcd4, #0097a7);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #00acc1, #007c91);
+  box-shadow: 0 4px 10px rgba(0, 188, 212, 0.3);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ===== SELECT & SLIDERS ===== */
+select, input[type="range"] {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+  outline: none;
+  font-size: 14px;
+}
+
+select option {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 100px;
+  height: 6px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #00bcd4;
+  box-shadow: 0 0 8px rgba(0, 188, 212, 0.8);
+}
+
+/* ===== BARS CONTAINER ===== */
+.bars-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 420px;
+  margin: 2rem auto;
+  gap: 4px;
+  width: 90%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+/* ===== BARS ===== */
+.bar {
+  background: linear-gradient(180deg, #00e676, #00c853);
+  border-radius: 3px;
+  box-shadow: 0 0 6px rgba(0, 230, 118, 0.5);
+  transition: height 0.2s, background 0.3s, transform 0.2s;
+}
+
+.bar.active {
+  background: linear-gradient(180deg, #ff4081, #f50057);
+  box-shadow: 0 0 12px rgba(255, 64, 129, 0.9);
+  transform: scale(1.05);
+}
+
+.bar.sorted {
+  background: linear-gradient(180deg, #2962ff, #1e40af);
+  box-shadow: 0 0 10px rgba(41, 98, 255, 0.7);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  color: #ccc;
+  padding: 1rem;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  margin-top: auto;
+  text-shadow: 0 0 3px rgba(255, 255, 255, 0.2);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .bars-container {
+    height: 300px;
+  }
+
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  button, select, input {
+    font-size: 12px;
+    padding: 0.4rem 0.8rem;
+  }
+}
